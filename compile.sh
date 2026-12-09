@@ -30,9 +30,6 @@ if [ ! -d "build" ]; then
 	git clone https://github.com/Drixevel/Chat-Processor.git
 	cp Chat-Processor/scripting/include/chat-processor.inc addons/sourcemod/scripting/include/
 	
-	git clone https://bitbucket.org/minimoney1/simple-chat-processor.git
-	cp simple-chat-processor/scripting/include/scp.inc addons/sourcemod/scripting/include/
-	
 	git clone https://github.com/KissLick/ColorVariables.git
 	cp ColorVariables/addons/sourcemod/scripting/includes/colorvariables.inc addons/sourcemod/scripting/include/
 
